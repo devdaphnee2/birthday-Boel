@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joyeux Anniversaire Bou ❤️❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Section 1 : Bannière Hero en diaporama plein écran -->
+  <header class="hero-slider" id="hero-slider">
+    <div class="hero-slide active" style="background-image: url('./images/moment1.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="hero-slide-content">
+        <span class="badge">Mein konig</span>
+        <h1>Joyeux Anniversaire,<br><span class="highlight-light">Bou</span> ❤️</h1>
+        <p class="hero-desc">
+          Elle a commence avec un simple simple invitation sur Facebook à laquelle je ne voulais répondre mais Dieu m'a guidé vers toi et ça fait 
+          deux semaines déjà que l'on se connait,nous partageons nos quotidiens choses qui n'est d'ailleurs pas facile compte tenu du décalage horaire.
+          Des kilomètres qui nous sépare ne nous empêche pas de s'aimer déjà un lien qui me fait sourire chaque soir durant nos appels vidéos.
+        </p>
+        <a href="#moments" class="btn-primary">Découvrir ta surprise ✨</a>
+      </div>
+    </div>
+
+    <div class="hero-slide" style="background-image: url('./images/moment10.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="hero-slide-content">
+        <span class="badge">Fun</span>
+        <h1>Tour<br><span class="highlight-light">monde</span></h1>
+        <p class="hero-desc">
+          Tu voyageras pour des destinations inconnus pas seulement pour le fun mais pour le travail.
+        </p>
+        <a href="#raisons" class="btn-primary">Voir pourquoi ❤️</a>
+      </div>
+    </div>
+
+    <div class="hero-slide" style="background-image: url('./images/moment2.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="hero-slide-content">
+        <span class="badge">Responsable</span>
+        <h1>Conférences<br><span class="highlight-light">meetings</span></h1>
+        <p class="hero-desc">
+          Tu seras invité à des meetings pour des conseils d'orientations aux jeunes qui veulent suivre tes pas.
+        </p>
+        <a href="#raisons" class="btn-primary">Voir pourquoi ❤️</a>
+      </div>
+    </div>
+
+    <div class="hero-slide" style="background-image: url('./images/moment3.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="hero-slide-content">
+        <span class="badge">Fun</span>
+        <h1>Tu mérites de vivre<br><span class="highlight-light">la vie de tes rêves</span></h1>
+        <p class="hero-desc">
+          Une vie remplie d'opportunités, de bénédictions, entouré de bonnes personnes, 
+          mais également de construire une famille harmonieuse
+        </p>
+        <a href="#raisons" class="btn-primary">Voir pourquoi ❤️</a>
+      </div>
+    </div>
+
+    <div class="hero-slide" style="background-image: url('./images/moment9.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="hero-slide-content">
+        <span class="badge">Fitness</span>
+        <h1>Foot<br><span class="highlight-light">Fitness</span></h1>
+        <p class="hero-desc">
+          En plus d'aimer le foot tu es aussi un sportif.
+        </p>
+        <a href="#quiz" class="btn-primary">Faire le quiz ✨</a>
+      </div>
+    </div>
+
+    <!-- Boutons ronds < et > en bas à gauche -->
+    <div class="hero-controls">
+      <button type="button" id="hero-prev" class="hero-arrow" aria-label="Slide précédente">‹</button>
+      <button type="button" id="hero-next" class="hero-arrow" aria-label="Slide suivante">›</button>
+    </div>
+  </header>
+
+  <!-- Section 2 : Nos petits moments (style photo Polaroid) -->
+  <section id="moments" class="section">
+    <div class="container">
+      <h2 class="section-title">Nos petits moments 📸</h2>
+      <p class="section-subtitle">Touche une carte pour l'agrandir</p>
+
+      <div class="polaroid-grid">
+        <button type="button" class="polaroid tilt-left"
+          data-img="./images/moment6.jpg"
+          data-caption="Un début inattendu sur Facebook 💜">
+          <img src="./images/moment6.jpg" alt="Premier échange">
+          <span class="polaroid-caption">Premier échange</span>
+        </button>
+
+        <button type="button" class="polaroid tilt-right"
+          data-img="./images/moment5.jpg"
+          data-caption="Deux semaines et déjà tant de complicité">
+          <img src="./images/moment5.jpg" alt="Nos échanges">
+          <span class="polaroid-caption">Nos échanges</span>
+        </button>
+
+        <button type="button" class="polaroid tilt-right"
+          data-img="./images/moment4.jpg"
+          data-caption="Même à distance, notre amour règne 💕">
+          <img src="./images/moment4.jpg" alt="La distance">
+          <span class="polaroid-caption">Malgré la distance</span>
+        </button>
+
+        <button type="button" class="polaroid tilt-left"
+          data-img="./images/moment7.jpg"
+          data-caption="Mon bébé 💑👨‍👩‍👧‍👦">
+          <img src="./images/moment7.jpg" alt="Charisma">
+          <span class="polaroid-caption">Charisma ✨</span>
+        </button>
+
+        <button type="button" class="polaroid tilt-left"
+          data-img="./images/moment3.jpg"
+          data-caption="Mon bébé 💑👨‍👩‍👧‍👦">
+          <img src="./images/moment3.jpg" alt="Ton sourire">
+          <span class="polaroid-caption">Ton sourire 💞</span>
+        </button>
+
+        <button type="button" class="polaroid tilt-right"
+          data-img="./images/moment8.jpg"
+          data-caption="Ces petits surnoms que tu me donnes">
+          <img src="./images/moment8.jpg" alt="Ta chérie">
+          <span class="polaroid-caption">Ta chérie 💞</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fenêtre d'agrandissement (Lightbox) quand on touche une photo -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-card">
+      <button id="close-lightbox" class="lightbox-close" type="button" aria-label="Fermer">✕</button>
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Section 3 : Cartes à retourner -->
+  <section id="raisons" class="section">
+    <div class="container">
+      <h2 class="section-title">Quelques raisons de sourire 💜</h2>
+      <p class="section-subtitle">Touche une carte pour la retourner</p>
+      <p id="cards-counter" class="cards-counter">Découvertes : 0 / 6</p>
+
+      <div class="flip-grid">
+        <button type="button" class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">1<span class="mini-heart">💜</span></div>
+            <div class="flip-back">Ta douceur durant nos conversations.</div>
+          </div>
+        </button>
+
+        <button type="button" class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">2<span class="mini-heart">💜</span></div>
+            <div class="flip-back">Tu prends le temps de m'écouter même quand tu es très têtu.</div>
+          </div>
+        </button>
+
+        <button type="button" class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">3<span class="mini-heart">💜</span></div>
+            <div class="flip-back">Ton sérieux et ta détermination pour tes études au Ghana.</div>
+          </div>
+        </button>
+
+        <button type="button" class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">4<span class="mini-heart">💜</span></div>
+            <div class="flip-back">La façon dont tu me fais sourire en quelques mots.</div>
+          </div>
+        </button>
+
+        <button type="button" class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">5<span class="mini-heart">💜</span></div>
+            <div class="flip-back">Malgré la distance, tu restes toujours attentionné.</div>
+          </div>
+        </button>
+
+        <button type="button" class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">6<span class="mini-heart">💜</span></div>
+            <div class="flip-back">Ces deux semaines donnent déjà envie de voir la suite.</div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4 : Mini-quiz romantique -->
+  <section id="quiz" class="section">
+    <div class="container">
+      <h2 class="section-title">Le petit quiz de Boel 💜</h2>
+      <p class="section-subtitle">Voyons si tu as suivi ces deux semaines...</p>
+
+      <form id="love-quiz" class="quiz-box">
+        <div class="quiz-question" data-answer="facebook">
+          <p class="q-title">1. Où nos chemins se sont-ils croisés ?</p>
+          <label class="option">
+            <input type="radio" name="q1" value="instagram"> Sur Instagram
+          </label>
+          <label class="option">
+            <input type="radio" name="q1" value="facebook"> Sur Facebook
+          </label>
+          <label class="option">
+            <input type="radio" name="q1" value="hasard"> Par pur hasard dans la rue
+          </label>
+        </div>
+
+        <div class="quiz-question" data-answer="deux-semaines">
+          <p class="q-title">2. Ça fait combien de temps qu'on se connaît ?</p>
+          <label class="option">
+            <input type="radio" name="q2" value="deux-semaines"> À peine deux semaines (et déjà beaucoup)
+          </label>
+          <label class="option">
+            <input type="radio" name="q2" value="cinq-ans"> Cinq ans dans une autre vie
+          </label>
+          <label class="option">
+            <input type="radio" name="q2" value="un-mois"> Déjà un mois entier
+          </label>
+        </div>
+
+        <div class="quiz-question" data-answer="ghana">
+          <p class="q-title">3. Où es-tu pour tes études malgré la distance ?</p>
+          <label class="option">
+            <input type="radio" name="q3" value="ghana"> Au Ghana
+          </label>
+          <label class="option">
+            <input type="radio" name="q3" value="lune"> Sur la Lune
+          </label>
+          <label class="option">
+            <input type="radio" name="q3" value="canada"> Au Canada
+          </label>
+        </div>
+
+        <div class="quiz-question" data-answer="violet">
+          <p class="q-title">4. Quelle est ta couleur préférée qui inspire ce site ?</p>
+          <label class="option">
+            <input type="radio" name="q4" value="violet"> Le violet
+          </label>
+          <label class="option">
+            <input type="radio" name="q4" value="jaune-fluo"> Le jaune fluo
+          </label>
+          <label class="option">
+            <input type="radio" name="q4" value="gris"> Le gris béton
+          </label>
+        </div>
+
+        <button type="submit" class="btn-primary quiz-submit">Valider mes réponses ✨</button>
+        <button type="button" id="quiz-reset" class="quiz-reset-btn">Recommencer le quiz</button>
+        <div id="quiz-result" class="quiz-result" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Section 5 : Mot de la fin & vœu d'anniversaire -->
+  <section id="voeu" class="section">
+    <div class="container">
+      <div class="final-card">
+        <span class="badge">Joyeux Anniversaire Amour</span>
+        <h2 class="section-title">Un vœu pour toi, Boel</h2>
+        <p class="final-text">
+          En deux semaines, tu as déjà pris une place spéciale. Que cette nouvelle année t'apporte la réussite dans tout ce que tu entreprendras et dans tes études au Ghana,
+          de beaux moments, et l'envie de continuer à écrire la suite avec moi. <br>
+          Que Dieu continue de nous garder afin que nous puissions construire une famille remplie de son amour, de bénédictions et d'attentions.
+        </p>
+        <button id="confetti-btn" class="btn-primary" type="button">Faire un vœu 💫</button>
+        <p id="wish-confirmation" class="wish-confirmation" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bouton cadeau flottant dans le coin en bas à droite -->
+  <button id="gift-fab" class="gift-fab" type="button" aria-label="Ouvrir le cadeau surprise">
+    🎁
+  </button>
+
+  <!-- Vue cadeau dédiée (fond blanc, gâteau, décorations, musique & message) -->
+  <div id="gift-page" class="gift-page" aria-hidden="true">
+    <div class="gift-top-bar">
+      <button id="replay-song-btn" class="gift-mini-btn" type="button">🎵 Rejouer</button>
+      <button id="close-gift-btn" class="gift-close-btn" type="button" aria-label="Fermer">✕</button>
+    </div>
+
+    <div class="gift-decor" aria-hidden="true">
+      <span>✦</span>
+      <span>🎀</span>
+      <span>💜</span>
+      <span>🎉</span>
+      <span>✦</span>
+    </div>
+
+    <div class="cake-stage">
+      <div class="candles">
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle tall"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+      </div>
+
+      <div class="cake">
+        <div class="icing"></div>
+        <div class="cake-layer top-layer"></div>
+        <div class="cake-layer bottom-layer"></div>
+      </div>
+      <div class="cake-plate"></div>
+    </div>
+
+    <div class="gift-footer-message">
+      <p class="love-message">Joyeux anniversaire Amour</p>
+      <p class="love-sub">Ce cadeau est pour toi M. Boel Meli 💜</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
